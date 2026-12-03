@@ -1,0 +1,22 @@
+{
+  "name": "versos-ia",
+  "version": "1.0.0",
+  "description": "Programa de consola que genera versos literarios con IA para pantallas de carga de videojuegos y los convierte en audio con un modelo de voz.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "versos",
+    "ia",
+    "videojuegos",
+    "texto-a-voz",
+    "node",
+    "consola"
+  ],
+  "author": "Tu Nombre <tu-correo@ejemplo.com>",
+  "license": "ISC",
+  "dependencies": {
+    "object-hash": "^3.0.0"
+  }
+}
